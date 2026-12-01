@@ -4,6 +4,7 @@ A two-player maze combat game developed in Java using Java Swing. Players naviga
 shoot projectiles, collect power-ups, and compete to be the last cat standing.
 
 📸 Gameplay Screenshot
+![Cat Duels Gameplay](cat-duels-gameplay.png)
 
 🎮 Features
 
