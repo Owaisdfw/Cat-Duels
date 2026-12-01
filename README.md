@@ -41,7 +41,7 @@ HashSet and Queue data structures are used to manage maze walls and projectiles.
 
 Clone this repository:
 
-git clone https://github.com/YOUR-USERNAME/Cat-Duels.git
+git clone https://github.com/Owaisdfw/Cat-Duels.git
 
 Open the project in IntelliJ IDEA.
 
